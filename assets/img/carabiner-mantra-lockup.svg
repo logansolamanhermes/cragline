@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420" role="img">
+<rect width="1600" height="420" fill="#A5C9CA"/>
+<text x="64" y="52" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" letter-spacing="2.5" fill="#D62828">FIG 02.2 — MANTRA LOCKUP</text>
+<ellipse cx="300" cy="202" rx="24" ry="34" fill="none" stroke="#2B2D2F" stroke-width="5"/><line x1="311" y1="173" x2="323" y2="200" stroke="#D62828" stroke-width="4"/>
+<text textLength="330" lengthAdjust="spacingAndGlyphs" x="376" y="242" font-family="'Archivo Black', Archivo, 'Helvetica Neue', Arial, sans-serif" font-size="114" letter-spacing="-3" fill="#2B2D2F" text-anchor="start" font-weight="700">CRAGLINE</text>
+<text x="720" y="180" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="34" fill="#2B2D2F">®</text>
+<rect x="770" y="160" width="3" height="82" fill="#D62828"/>
+<text x="771" y="300" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#D62828" text-anchor="middle" font-weight="400">2 PT</text>
+<text x="812" y="228" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="44" letter-spacing="6.2" fill="#2B2D2F">VERTICAL.</text>
+<text x="64" y="380" font-family="'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#6E6A60" text-anchor="start" font-weight="400">DIVIDER FULL CAP-HEIGHT · 0.5X OFFSET · TERMINAL FULL STOP MANDATORY</text>
+</svg>
